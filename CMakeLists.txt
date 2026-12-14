@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.20)
+project(fh6_trainer_cfg LANGUAGES CXX)
+set(CMAKE_CXX_STANDARD 20)
+add_executable(fh6_cfg src/main.cpp src/hotkey_table.cpp)
+target_include_directories(fh6_cfg PRIVATE include)
